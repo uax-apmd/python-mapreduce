@@ -1,0 +1,100 @@
+{"id": 1, "user": "alice", "text": "Learning MapReduce in Python with big data", "timestamp": "2025-09-24T10:00:00", "lang": "en"}
+{"id": 2, "user": "bob", "text": "Big data y Hadoop hacen MapReduce facil", "timestamp": "2025-09-24T10:01:00", "lang": "es"}
+{"id": 3, "user": "carla", "text": "Hadoop est au coeur des lacs de donnees", "timestamp": "2025-09-24T10:02:00", "lang": "fr"}
+{"id": 4, "user": "daniel", "text": "MapReduce e distribuzione dei carichi", "timestamp": "2025-09-24T10:03:00", "lang": "it"}
+{"id": 5, "user": "sofia", "text": "MapReduce processa logs empresariais", "timestamp": "2025-09-24T10:04:00", "lang": "pt"}
+{"id": 6, "user": "marco", "text": "Hadoop unterstutzt maschinelles Lernen", "timestamp": "2025-09-24T10:05:00", "lang": "de"}
+{"id": 7, "user": "joao", "text": "Streaming data grows with Hadoop use", "timestamp": "2025-09-24T10:06:00", "lang": "en"}
+{"id": 8, "user": "katrin", "text": "Los clusters Hadoop son escalables", "timestamp": "2025-09-24T10:07:00", "lang": "es"}
+{"id": 9, "user": "emma", "text": "Python et Hadoop simplifient l analyse", "timestamp": "2025-09-24T10:08:00", "lang": "fr"}
+{"id": 10, "user": "liam", "text": "Python e Hadoop migliorano i flussi di dati", "timestamp": "2025-09-24T10:09:00", "lang": "it"}
+{"id": 11, "user": "nina", "text": "O Hadoop transforma como lidamos com big data", "timestamp": "2025-09-24T10:10:00", "lang": "pt"}
+{"id": 12, "user": "paolo", "text": "Big Data verandert Unternehmen weltweit", "timestamp": "2025-09-24T10:11:00", "lang": "de"}
+{"id": 13, "user": "lucas", "text": "Big data is the new oil processed with Hadoop", "timestamp": "2025-09-24T10:12:00", "lang": "en"}
+{"id": 14, "user": "ana", "text": "Los datos masivos requieren Hadoop y MapReduce", "timestamp": "2025-09-24T10:13:00", "lang": "es"}
+{"id": 15, "user": "alice", "text": "Python facilite l apprentissage de Hadoop", "timestamp": "2025-09-24T10:14:00", "lang": "fr"}
+{"id": 16, "user": "bob", "text": "Cluster Hadoop scalano con Python jobs", "timestamp": "2025-09-24T10:15:00", "lang": "it"}
+{"id": 17, "user": "carla", "text": "Hadoop e Python tornam analises possiveis", "timestamp": "2025-09-24T10:16:00", "lang": "pt"}
+{"id": 18, "user": "daniel", "text": "Big Data braucht verteilte Systeme", "timestamp": "2025-09-24T10:17:00", "lang": "de"}
+{"id": 19, "user": "sofia", "text": "MapReduce sorts and aggregates logs", "timestamp": "2025-09-24T10:18:00", "lang": "en"}
+{"id": 20, "user": "marco", "text": "Python conecta datos con MapReduce", "timestamp": "2025-09-24T10:19:00", "lang": "es"}
+{"id": 21, "user": "joao", "text": "Le big data avec Hadoop et Python est fascinant", "timestamp": "2025-09-24T10:20:00", "lang": "fr"}
+{"id": 22, "user": "katrin", "text": "Python rende MapReduce piu leggibile", "timestamp": "2025-09-24T10:21:00", "lang": "it"}
+{"id": 23, "user": "emma", "text": "Big data pipelines usam Hadoop em nuvem", "timestamp": "2025-09-24T10:22:00", "lang": "pt"}
+{"id": 24, "user": "liam", "text": "Hadoop speichert grosse Datenmengen", "timestamp": "2025-09-24T10:23:00", "lang": "de"}
+{"id": 25, "user": "nina", "text": "Hadoop clusters manage terabytes of logs", "timestamp": "2025-09-24T10:24:00", "lang": "en"}
+{"id": 26, "user": "paolo", "text": "MapReduce combina y ordena datos en Hadoop", "timestamp": "2025-09-24T10:25:00", "lang": "es"}
+{"id": 27, "user": "lucas", "text": "Les clusters Hadoop gerent des teraoctets", "timestamp": "2025-09-24T10:26:00", "lang": "fr"}
+{"id": 28, "user": "ana", "text": "MapReduce permette analisi parallele", "timestamp": "2025-09-24T10:27:00", "lang": "it"}
+{"id": 29, "user": "alice", "text": "MapReduce organiza grandes volumes de dados", "timestamp": "2025-09-24T10:28:00", "lang": "pt"}
+{"id": 30, "user": "bob", "text": "Python integriert sich mit Hadoop Streaming", "timestamp": "2025-09-24T10:29:00", "lang": "de"}
+{"id": 31, "user": "carla", "text": "Learning MapReduce in Python with big data", "timestamp": "2025-09-24T10:30:00", "lang": "en"}
+{"id": 32, "user": "daniel", "text": "Big data y Hadoop hacen MapReduce facil", "timestamp": "2025-09-24T10:31:00", "lang": "es"}
+{"id": 33, "user": "sofia", "text": "Hadoop est au coeur des lacs de donnees", "timestamp": "2025-09-24T10:32:00", "lang": "fr"}
+{"id": 34, "user": "marco", "text": "MapReduce e distribuzione dei carichi", "timestamp": "2025-09-24T10:33:00", "lang": "it"}
+{"id": 35, "user": "joao", "text": "MapReduce processa logs empresariais", "timestamp": "2025-09-24T10:34:00", "lang": "pt"}
+{"id": 36, "user": "katrin", "text": "Hadoop unterstutzt maschinelles Lernen", "timestamp": "2025-09-24T10:35:00", "lang": "de"}
+{"id": 37, "user": "emma", "text": "Streaming data grows with Hadoop use", "timestamp": "2025-09-24T10:36:00", "lang": "en"}
+{"id": 38, "user": "liam", "text": "Los clusters Hadoop son escalables", "timestamp": "2025-09-24T10:37:00", "lang": "es"}
+{"id": 39, "user": "nina", "text": "Python et Hadoop simplifient l analyse", "timestamp": "2025-09-24T10:38:00", "lang": "fr"}
+{"id": 40, "user": "paolo", "text": "Python e Hadoop migliorano i flussi di dati", "timestamp": "2025-09-24T10:39:00", "lang": "it"}
+{"id": 41, "user": "lucas", "text": "O Hadoop transforma como lidamos com big data", "timestamp": "2025-09-24T10:40:00", "lang": "pt"}
+{"id": 42, "user": "ana", "text": "Big Data verandert Unternehmen weltweit", "timestamp": "2025-09-24T10:41:00", "lang": "de"}
+{"id": 43, "user": "alice", "text": "Big data is the new oil processed with Hadoop", "timestamp": "2025-09-24T10:42:00", "lang": "en"}
+{"id": 44, "user": "bob", "text": "Los datos masivos requieren Hadoop y MapReduce", "timestamp": "2025-09-24T10:43:00", "lang": "es"}
+{"id": 45, "user": "carla", "text": "Python facilite l apprentissage de Hadoop", "timestamp": "2025-09-24T10:44:00", "lang": "fr"}
+{"id": 46, "user": "daniel", "text": "Cluster Hadoop scalano con Python jobs", "timestamp": "2025-09-24T10:45:00", "lang": "it"}
+{"id": 47, "user": "sofia", "text": "Hadoop e Python tornam analises possiveis", "timestamp": "2025-09-24T10:46:00", "lang": "pt"}
+{"id": 48, "user": "marco", "text": "Big Data braucht verteilte Systeme", "timestamp": "2025-09-24T10:47:00", "lang": "de"}
+{"id": 49, "user": "joao", "text": "MapReduce sorts and aggregates logs", "timestamp": "2025-09-24T10:48:00", "lang": "en"}
+{"id": 50, "user": "katrin", "text": "Python conecta datos con MapReduce", "timestamp": "2025-09-24T10:49:00", "lang": "es"}
+{"id": 51, "user": "emma", "text": "Le big data avec Hadoop et Python est fascinant", "timestamp": "2025-09-24T10:50:00", "lang": "fr"}
+{"id": 52, "user": "liam", "text": "Python rende MapReduce piu leggibile", "timestamp": "2025-09-24T10:51:00", "lang": "it"}
+{"id": 53, "user": "nina", "text": "Big data pipelines usam Hadoop em nuvem", "timestamp": "2025-09-24T10:52:00", "lang": "pt"}
+{"id": 54, "user": "paolo", "text": "Hadoop speichert grosse Datenmengen", "timestamp": "2025-09-24T10:53:00", "lang": "de"}
+{"id": 55, "user": "lucas", "text": "Hadoop clusters manage terabytes of logs", "timestamp": "2025-09-24T10:54:00", "lang": "en"}
+{"id": 56, "user": "ana", "text": "MapReduce combina y ordena datos en Hadoop", "timestamp": "2025-09-24T10:55:00", "lang": "es"}
+{"id": 57, "user": "alice", "text": "Les clusters Hadoop gerent des teraoctets", "timestamp": "2025-09-24T10:56:00", "lang": "fr"}
+{"id": 58, "user": "bob", "text": "MapReduce permette analisi parallele", "timestamp": "2025-09-24T10:57:00", "lang": "it"}
+{"id": 59, "user": "carla", "text": "MapReduce organiza grandes volumes de dados", "timestamp": "2025-09-24T10:58:00", "lang": "pt"}
+{"id": 60, "user": "daniel", "text": "Python integriert sich mit Hadoop Streaming", "timestamp": "2025-09-24T10:59:00", "lang": "de"}
+{"id": 61, "user": "sofia", "text": "Learning MapReduce in Python with big data", "timestamp": "2025-09-24T11:00:00", "lang": "en"}
+{"id": 62, "user": "marco", "text": "Big data y Hadoop hacen MapReduce facil", "timestamp": "2025-09-24T11:01:00", "lang": "es"}
+{"id": 63, "user": "joao", "text": "Hadoop est au coeur des lacs de donnees", "timestamp": "2025-09-24T11:02:00", "lang": "fr"}
+{"id": 64, "user": "katrin", "text": "MapReduce e distribuzione dei carichi", "timestamp": "2025-09-24T11:03:00", "lang": "it"}
+{"id": 65, "user": "emma", "text": "MapReduce processa logs empresariais", "timestamp": "2025-09-24T11:04:00", "lang": "pt"}
+{"id": 66, "user": "liam", "text": "Hadoop unterstutzt maschinelles Lernen", "timestamp": "2025-09-24T11:05:00", "lang": "de"}
+{"id": 67, "user": "nina", "text": "Streaming data grows with Hadoop use", "timestamp": "2025-09-24T11:06:00", "lang": "en"}
+{"id": 68, "user": "paolo", "text": "Los clusters Hadoop son escalables", "timestamp": "2025-09-24T11:07:00", "lang": "es"}
+{"id": 69, "user": "lucas", "text": "Python et Hadoop simplifient l analyse", "timestamp": "2025-09-24T11:08:00", "lang": "fr"}
+{"id": 70, "user": "ana", "text": "Python e Hadoop migliorano i flussi di dati", "timestamp": "2025-09-24T11:09:00", "lang": "it"}
+{"id": 71, "user": "alice", "text": "O Hadoop transforma como lidamos com big data", "timestamp": "2025-09-24T11:10:00", "lang": "pt"}
+{"id": 72, "user": "bob", "text": "Big Data verandert Unternehmen weltweit", "timestamp": "2025-09-24T11:11:00", "lang": "de"}
+{"id": 73, "user": "carla", "text": "Big data is the new oil processed with Hadoop", "timestamp": "2025-09-24T11:12:00", "lang": "en"}
+{"id": 74, "user": "daniel", "text": "Los datos masivos requieren Hadoop y MapReduce", "timestamp": "2025-09-24T11:13:00", "lang": "es"}
+{"id": 75, "user": "sofia", "text": "Python facilite l apprentissage de Hadoop", "timestamp": "2025-09-24T11:14:00", "lang": "fr"}
+{"id": 76, "user": "marco", "text": "Cluster Hadoop scalano con Python jobs", "timestamp": "2025-09-24T11:15:00", "lang": "it"}
+{"id": 77, "user": "joao", "text": "Hadoop e Python tornam analises possiveis", "timestamp": "2025-09-24T11:16:00", "lang": "pt"}
+{"id": 78, "user": "katrin", "text": "Big Data braucht verteilte Systeme", "timestamp": "2025-09-24T11:17:00", "lang": "de"}
+{"id": 79, "user": "emma", "text": "MapReduce sorts and aggregates logs", "timestamp": "2025-09-24T11:18:00", "lang": "en"}
+{"id": 80, "user": "liam", "text": "Python conecta datos con MapReduce", "timestamp": "2025-09-24T11:19:00", "lang": "es"}
+{"id": 81, "user": "nina", "text": "Le big data avec Hadoop et Python est fascinant", "timestamp": "2025-09-24T11:20:00", "lang": "fr"}
+{"id": 82, "user": "paolo", "text": "Python rende MapReduce piu leggibile", "timestamp": "2025-09-24T11:21:00", "lang": "it"}
+{"id": 83, "user": "lucas", "text": "Big data pipelines usam Hadoop em nuvem", "timestamp": "2025-09-24T11:22:00", "lang": "pt"}
+{"id": 84, "user": "ana", "text": "Hadoop speichert grosse Datenmengen", "timestamp": "2025-09-24T11:23:00", "lang": "de"}
+{"id": 85, "user": "alice", "text": "Hadoop clusters manage terabytes of logs", "timestamp": "2025-09-24T11:24:00", "lang": "en"}
+{"id": 86, "user": "bob", "text": "MapReduce combina y ordena datos en Hadoop", "timestamp": "2025-09-24T11:25:00", "lang": "es"}
+{"id": 87, "user": "carla", "text": "Les clusters Hadoop gerent des teraoctets", "timestamp": "2025-09-24T11:26:00", "lang": "fr"}
+{"id": 88, "user": "daniel", "text": "MapReduce permette analisi parallele", "timestamp": "2025-09-24T11:27:00", "lang": "it"}
+{"id": 89, "user": "sofia", "text": "MapReduce organiza grandes volumes de dados", "timestamp": "2025-09-24T11:28:00", "lang": "pt"}
+{"id": 90, "user": "marco", "text": "Python integriert sich mit Hadoop Streaming", "timestamp": "2025-09-24T11:29:00", "lang": "de"}
+{"id": 91, "user": "joao", "text": "Learning MapReduce in Python with big data", "timestamp": "2025-09-24T11:30:00", "lang": "en"}
+{"id": 92, "user": "katrin", "text": "Big data y Hadoop hacen MapReduce facil", "timestamp": "2025-09-24T11:31:00", "lang": "es"}
+{"id": 93, "user": "emma", "text": "Hadoop est au coeur des lacs de donnees", "timestamp": "2025-09-24T11:32:00", "lang": "fr"}
+{"id": 94, "user": "liam", "text": "MapReduce e distribuzione dei carichi", "timestamp": "2025-09-24T11:33:00", "lang": "it"}
+{"id": 95, "user": "nina", "text": "MapReduce processa logs empresariais", "timestamp": "2025-09-24T11:34:00", "lang": "pt"}
+{"id": 96, "user": "paolo", "text": "Hadoop unterstutzt maschinelles Lernen", "timestamp": "2025-09-24T11:35:00", "lang": "de"}
+{"id": 97, "user": "lucas", "text": "Streaming data grows with Hadoop use", "timestamp": "2025-09-24T11:36:00", "lang": "en"}
+{"id": 98, "user": "ana", "text": "Los clusters Hadoop son escalables", "timestamp": "2025-09-24T11:37:00", "lang": "es"}
+{"id": 99, "user": "alice", "text": "Python et Hadoop simplifient l analyse", "timestamp": "2025-09-24T11:38:00", "lang": "fr"}
+{"id": 100, "user": "bob", "text": "Python e Hadoop migliorano i flussi di dati", "timestamp": "2025-09-24T11:39:00", "lang": "it"}
